@@ -1,0 +1,9 @@
+
+BEGIN:VCARD
+VERSION:3.0
+FN:Dr. Regine Mabulay Escanilla Dental Clinic
+ORG:Dr. Regine Mabulay Escanilla Dental Clinic
+TEL;TYPE=WORK,VOICE:+639562613988
+EMAIL:regineescanilla88@gmail.com
+ADDRESS:Quezon Ave., Sampaloc, Quezon
+END:VCARD
